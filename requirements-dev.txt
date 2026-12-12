@@ -1,6 +1,6 @@
 # Only needed to build, draw the icon and run the security checks.
 pyinstaller==6.22.3
-pyinstaller-hooks-contrib==2026.10
+pyinstaller-hooks-contrib==2026.11
 pillow==13.0.0
 bandit==1.9.4
 pip-audit==2.10.1
